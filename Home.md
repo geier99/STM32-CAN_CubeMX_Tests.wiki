@@ -5,7 +5,7 @@ Welcome to the STM32-CAN_CubeMX_Tests wiki!
 The hardware which is used by this software:
 http://www.elektronik-keller.de/index.php/2-uncategorised/25-stm32-can-hardware-v1-2
 
-This is only for demonstration and and shows my effort to start with using the STM32CubeMx.
+This is only for demonstration and and shows my effort to start with  the use of STM32CubeMx.
 
 Important note: 
 *  **Do not flash this software to my interface , because my interfaces are delivered with an bootloader**
