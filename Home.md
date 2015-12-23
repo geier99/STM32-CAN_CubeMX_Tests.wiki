@@ -3,7 +3,7 @@ Welcome to the STM32-CAN_CubeMX_Tests wiki!
 ![STM32-CAN - CAN-Bus Interface for HS and FT CAN ](http://www.elektronik-keller.de/images/st_projekte/stm32_can/stm32-CAN_V12.jpg)
 
 The hardware which is used by this software:
-http://www.elektronik-keller.de/index.php/2-uncategorised/25-stm32-can-hardware-v1-2
+http://www.elektronik-keller.de/index.php/stm32-projekte1
 
 This is only for demonstration and and shows my effort to start with  the use of STM32CubeMx.
 
