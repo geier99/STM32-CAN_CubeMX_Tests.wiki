@@ -14,6 +14,7 @@ My first attemtps for this project are:
 * controll the led from the board
 * send a CAN-Testmessage  Standard and a cylic extended Frame message
 * receive CAN-Message and toggle the blue LED on each received message
+* USB handling for receiving and sending messages over USB
 
 Please open the "stm32_test.ioc" file from the "STM32-Test" folder to see my current configuration which I have used for CubeMx
 
